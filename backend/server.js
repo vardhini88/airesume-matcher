@@ -16,6 +16,7 @@ const app = express();
 // Middleware (Allows local Vite frontend and deployed Vercel frontend)
 const allowedOrigins = [
   'http://localhost:5173',
+  'https://airesume-matcher.vercel.app',
   process.env.FRONTEND_URL,
 ].filter(Boolean);
 
